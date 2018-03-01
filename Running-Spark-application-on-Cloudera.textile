@@ -3,3 +3,9 @@
 
 2. Navigate HDFS on Cloudera : 
 sudo -u hdfs hadoop fs -ls hdfs:/
+(then it will show something like hdfs:///user) 
+
+3. Navigate inside of user path in hdfs 
+hadoop fs -ls /user
+(then it will show sub folder under /user/soojung, this matches the File Browser from Hue)
+
