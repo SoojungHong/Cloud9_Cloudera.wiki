@@ -13,3 +13,11 @@ hadoop fs -ls /user
 pscp -P 22 file.txt root@ip_address:/root 
 (it will ask password) 
 
+5. move file in root of Clouder to hdfs (/user/soojung) : 
+Let's say there is a file called input.txt and first move to folder 'soojung' under root 
+cp input.txt ~/soojung/input.txt
+
+To put file into HDFS : 
+hdfs dfs -put input.txt hdfs:///user/root 
+
+
