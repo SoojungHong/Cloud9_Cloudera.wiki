@@ -9,3 +9,7 @@ sudo -u hdfs hadoop fs -ls hdfs:/
 hadoop fs -ls /user
 (then it will show sub folder under /user/soojung, this matches the File Browser from Hue)
 
+4. Transfer file from local computer to Clouder 
+pscp -P 22 file.txt root@ip_address:/root 
+(it will ask password) 
+
