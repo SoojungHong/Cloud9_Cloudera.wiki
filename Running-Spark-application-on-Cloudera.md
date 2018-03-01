@@ -1,0 +1,1 @@
+1. spark-shell location : /usr/bin/spark-shell 
